@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0567-permutation-in-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ahumangurmil/Java-DSA/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1544-make-the-string-great](https://github.com/ahumangurmil/Java-DSA/tree/master/1544-make-the-string-great) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ahumangurmil/Java-DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ahumangurmil/Java-DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -157,4 +158,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/ahumangurmil/Java-DSA/tree/master/0175-combine-two-tables) |
+## Stack
+|  |
+| ------- |
+| [1544-make-the-string-great](https://github.com/ahumangurmil/Java-DSA/tree/master/1544-make-the-string-great) |
 <!---LeetCode Topics End-->
