@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1089-duplicate-zeros](https://github.com/ahumangurmil/Java-DSA/tree/master/1089-duplicate-zeros) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ahumangurmil/Java-DSA/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ahumangurmil/Java-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2104-sum-of-subarray-ranges](https://github.com/ahumangurmil/Java-DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/ahumangurmil/Java-DSA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/ahumangurmil/Java-DSA/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ahumangurmil/Java-DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -172,8 +173,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/ahumangurmil/Java-DSA/tree/master/0143-reorder-list) |
 | [1544-make-the-string-great](https://github.com/ahumangurmil/Java-DSA/tree/master/1544-make-the-string-great) |
+| [2104-sum-of-subarray-ranges](https://github.com/ahumangurmil/Java-DSA/tree/master/2104-sum-of-subarray-ranges) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/ahumangurmil/Java-DSA/tree/master/0141-linked-list-cycle) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ahumangurmil/Java-DSA/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
