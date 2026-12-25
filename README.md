@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/ahumangurmil/Java-DSA/tree/master/0012-integer-to-roman) |
 | [0141-linked-list-cycle](https://github.com/ahumangurmil/Java-DSA/tree/master/0141-linked-list-cycle) |
+| [0290-word-pattern](https://github.com/ahumangurmil/Java-DSA/tree/master/0290-word-pattern) |
 | [0424-longest-repeating-character-replacement](https://github.com/ahumangurmil/Java-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0567-permutation-in-string) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/ahumangurmil/Java-DSA/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/ahumangurmil/Java-DSA/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0290-word-pattern](https://github.com/ahumangurmil/Java-DSA/tree/master/0290-word-pattern) |
 | [0424-longest-repeating-character-replacement](https://github.com/ahumangurmil/Java-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ahumangurmil/Java-DSA/tree/master/0567-permutation-in-string) |
